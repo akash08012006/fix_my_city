@@ -1,0 +1,46 @@
+{
+  "users": [
+    {
+      "uid": "user_1787475411926_u1jbjj5ch",
+      "name": "Jane Citizen",
+      "email": "jane@example.com",
+      "password": "password123",
+      "role": "citizen",
+      "createdAt": "2026-08-23T08:56:51.926Z"
+    },
+    {
+      "uid": "google_1787475479158_wj1r79wap",
+      "name": "AKASHB",
+      "email": "akashb08012006@gmail.com",
+      "role": "citizen",
+      "createdAt": "2026-08-23T08:57:59.160Z"
+    }
+  ],
+  "complaints": [
+    {
+      "userId": "user_1787475411926_u1jbjj5ch",
+      "userName": "Jane Citizen",
+      "title": "Pothole on 5th Avenue",
+      "description": "Deep pothole causing vehicle damage",
+      "category": "Roads",
+      "priority": "High",
+      "status": "Pending",
+      "location": "5th Avenue & Elm St",
+      "createdAt": "2026-08-23T08:56:52.238Z",
+      "id": "complaint_1787475412239_rvxskdh26"
+    },
+    {
+      "userId": "google_1787475479158_wj1r79wap",
+      "userName": "AKASHB",
+      "title": "sgfdhkjl",
+      "description": "rwaestdyfgihj",
+      "category": "Other",
+      "priority": "Medium",
+      "status": "Pending",
+      "imageUrl": "/uploads/image_1787475498400_nepydcvcs.png",
+      "location": "SADFGHJ",
+      "createdAt": "2026-08-23T08:58:18.415Z",
+      "id": "complaint_1787475498416_gf5f48uxc"
+    }
+  ]
+}

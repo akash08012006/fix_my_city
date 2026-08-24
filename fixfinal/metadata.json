@@ -1,0 +1,6 @@
+{
+  "name": "FixMyCity",
+  "description": "Smart AI-Based Complaint Management System for Smart Cities.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
